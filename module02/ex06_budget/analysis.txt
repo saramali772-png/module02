@@ -1,41 +1,69 @@
 1. SPENDING BY CATEGORY
-| Category | 3 months ago | 2 months ago | Last month | Total    |
-|----------|------------- |--------------|------------|-------   |
-| Housing  | 2,190.00     | 2,190.00     | 2,190.00   | 6,570.00 |
-| Food     | 756.95       | 847.60       | 760.60     | 2,365.15 |
-| Transport| 218.40       | 262.80       | 218.40     | 699.60   |
-| Subscriptions & Utilities | 216.37     | 223.07     | 242.56 | 682.00 |
-| Leisure  | 91.00        | 387.90       | 45.00      | 523.90   |
-| Other    | 23.80        | 0.00         | 157.90     | 181.70   |
-| Total    | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35 |
+
+| Category                  | 3 months ago | 2 months ago | Last month | Total      |
+|---------------------------|--------------|--------------|------------|------------|
+| Housing                   | 2,190.00     | 2,190.00     | 2,190.00   | 6,570.00   |
+| Food                      | 756.95       | 847.60       | 760.60     | 2,365.15   |
+| Transport                 | 218.40       | 262.80       | 218.40     | 699.60     |
+| Subscriptions & Utilities | 216.37       | 223.07       | 242.56     | 682.00     |
+| Leisure                   | 91.00        | 387.90       | 45.00      | 523.90     |
+| Other                     | 23.80        | 0.00         | 157.90     | 181.70     |
+|---------------------------|--------------|--------------|------------|------------|
+| TOTAL                     | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35  |
 
 2. ANOMALIES
-| Date | Label | Amount (€) | Problem |
-|------|-------|------------|---------|
-| 3 months ago, Day 12 (x2); 2 months ago, Day 12 (x2); Last month, Day 12 (x2) | DD STREAMGALAXY | -12.99 (x5) & -15.99 (x1) | Billed twice on the 12th of every month (duplicate direct debit), and one of the two charges increased silently from 12.99 € to 15.99 € last month (+3.00 €). |
-| 2 months ago, Day 14 (x2) | CARD HYPERION SUPERMARKET | -132.40 (x2) | Exact duplicate card charge of 132.40 € on the same day, inflating that month's supermarket bill by 132.40 €. |
-| 2 months ago, Day 27 | CARD FUEL ORBITAL STATION 7 | -112.80 | Abnormal fuel spike (+44.40 € / +64.9% above the regular 68.40 € monthly refill seen 3 months ago and last month). |
-| Last month, Day 14 | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | -29.99 | New high-cost recurring subscription appeared last month alongside existing streaming/music plans; likely an uncancelled free trial. |
+
+| Date                                      | Label                              | Amount (€)          | Problem |
+|-------------------------------------------|------------------------------------|---------------------|---------|
+| 3 months ago, Day 12 (x2)                 |                                    |                     |         |
+| 2 months ago, Day 12 (x2)                 | DD STREAMGALAXY                    | -12.99 (x5)         | Billed twice on the 12th of every month (duplicate direct debit). |
+| Last month, Day 12 (x2)                   |                                    | -15.99 (x1)         | One of the two charges increased silently from 12.99 € to 15.99 € last month (+3.00 €). |
+|-------------------------------------------|------------------------------------|---------------------|---------|
+| 2 months ago, Day 14 (x2)                 | CARD HYPERION SUPERMARKET          | -132.40 (x2)        | Exact duplicate card charge of 132.40 € on the same day, inflating that month's supermarket bill by 132.40 €. |
+|-------------------------------------------|------------------------------------|---------------------|---------|
+| 2 months ago, Day 27                    | CARD FUEL ORBITAL STATION 7        | -112.80             | Abnormal fuel spike (+44.40 € / +64.9% above the regular 68.40 € monthly refill seen 3 months ago and last month). |
+|-------------------------------------------|------------------------------------|---------------------|---------|
+| Last month, Day 14                       | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | -29.99          | New high-cost recurring subscription appeared last month alongside existing streaming/music plans; likely an uncancelled free trial. |
+
 
 3. SAVINGS
-| Saving | Calculation | Gain over a year (€) |
-|--------|-------------|----------------------|
-| Eliminate the duplicate DD StreamGalaxy direct debit (keep single 15.99 € subscription, cancel 12.99 € duplicate) | 12.99 € x 12 months = 155.88 € | 155.88 |
-| Cancel the newly added DD Galactic Prime monthly subscription (29.99 €/month) | 29.99 € x 12 months = 359.88 € | 359.88 |
-| Cap restaurant dining out at 40.00 €/month (down from the 3-month average of 86.00 €/month: (186.00 + 0.00 + 72.00) / 3) | (86.00 € - 40.00 €) = 46.00 €/month x 12 months = 552.00 € | 552.00 |
+| Saving                                      | Calculation                                      | Gain over a year (€) |
+|---------------------------------------------|--------------------------------------------------|----------------------|
+| Eliminate the duplicate DD StreamGalaxy     | 12.99 € x 12 months = 155.88 €                  | 155.88               |
+| direct debit (keep single 15.99 € plan,     |                                                  |                      |
+| cancel 12.99 € duplicate).                  |                                                  |                      |
+|---------------------------------------------|--------------------------------------------------|----------------------|
+| Cancel the newly added DD Galactic Prime   | 29.99 € x 12 months = 359.88 €                  | 359.88               |
+| monthly subscription (29.99 €/month).       |                                                  |                      |
+|---------------------------------------------|--------------------------------------------------|----------------------|
+| Cap restaurant dining out at 40.00 €/month  | (86.00 € - 40.00 €) = 46.00 €/month             | 552.00               |
+| (down from the 3-month average of           | 46.00 € x 12 months = 552.00 €                  |                      |
+| 86.00 €/month: (186.00 + 0.00 + 72.00) / 3).|                                                  |                      |
+
 
 4. MONTHLY BUDGET ON MAGRATHEA
-| Item | Monthly amount (€) | Comment |
-|-----------|--------------------|---------|
-| Rent | 1,650.00 | Fixed Magrathea rent including building charges; replaces VogSphere Rent (2,050.00 €) and Light City Parking (60.00 €). |
-| Home & contents insurance | 80.00 | Vogon Home (42.00 €) + Towel Home Contents (38.00 €) transferred to Magrathea address. |
-| Electricity | 95.00 | Based on 3-month average ((95.40 + 102.10 + 88.60) / 3 = 95.37 €), if billed outside rent charges. |
-| Broadband & mobile plans (x2) | 85.00 | SubEtha Broadband (35.00 €) + 2 Mobile Plans (50.00 €). |
-| Media subscriptions | 25.98 | Single StreamGalaxy plan (15.99 €) + Babel Music Family (9.99 €); duplicate StreamGalaxy and Galactic Prime removed. |
-| Groceries (supermarket & local market) | 620.00 | Consolidates Hyperion Supermarket (~584.85 € clean avg) and Light City Market (~36.73 € avg) for a family of 4. |
-| School canteen (2 children) | 110.00 | Replaces Light City School Canteen (110.00 €) at the children's new Magrathea school. |
-| Restaurants & outings | 100.00 | Family dining allowance (3-month average was 86.00 €). |
-| Spacecar insurance & orbital fuel | 122.40 | Towel Spacecar insurance (54.00 €) + regular fuel (68.40 €); Light City Transport Pass x2 (96.00 €) removed. |
-| Kids activities & leisure | 90.00 | Replaces Zaphod Fitness Club Light City (45.00 €) plus cinema/books/activities for ages 9 and 6. |
-| Pharmacy & miscellaneous | 30.00 | Replaces Light City Central Pharmacy (~19.60 € avg) and occasional school supplies. |
-| Total | 3,008.38 | Leaves 2,991.62 € monthly surplus out of 6,000.00 € combined net salaries (2,600.00 € + 3,400.00 €). |
+| Item                              | Monthly amount (€) | Comment |
+|-----------------------------------|--------------------|---------|
+| Rent                              | 1,650.00           | Fixed Magrathea rent including building charges; replaces VogSphere Rent (2,050.00 €) and Light City Parking (60.00 €). |
+|-----------------------------------|--------------------|---------|
+| Home & contents insurance         | 80.00              | Vogon Home (42.00 €) + Towel Home Contents (38.00 €) transferred to Magrathea address. |
+|-----------------------------------|--------------------|---------|
+| Electricity                       | 95.00              | Based on 3-month average ((95.40 + 102.10 + 88.60) / 3 = 95.37 €), if billed outside rent charges. |
+|-----------------------------------|--------------------|---------|
+| Broadband & mobile plans (x2)     | 85.00              | SubEtha Broadband (35.00 €) + 2 Mobile Plans (50.00 €). |
+|-----------------------------------|--------------------|---------|
+| Media subscriptions               | 25.98              | Single StreamGalaxy plan (15.99 €) + Babel Music Family (9.99 €); duplicate StreamGalaxy and Galactic Prime removed. |
+|-----------------------------------|--------------------|---------|
+| Groceries (supermarket & market)  | 620.00             | Consolidates Hyperion Supermarket (~584.85 € clean avg) and Light City Market (~36.73 € avg) for a family of 4. |
+|-----------------------------------|--------------------|---------|
+| School canteen (2 children)       | 110.00             | Replaces Light City School Canteen (110.00 €) at the children's new Magrathea school. |
+|-----------------------------------|--------------------|---------|
+| Restaurants & outings             | 100.00             | Family dining allowance (3-month average was 86.00 €). |
+|-----------------------------------|--------------------|---------|
+| Spacecar insurance & orbital fuel | 122.40             | Towel Spacecar insurance (54.00 €) + regular fuel (68.40 €); Light City Transport Pass x2 (96.00 €) removed. |
+|-----------------------------------|--------------------|---------|
+| Kids activities & leisure         | 90.00              | Replaces Zaphod Fitness Club Light City (45.00 €) plus cinema/books/activities for ages 9 and 6. |
+|-----------------------------------|--------------------|---------|
+| Pharmacy & miscellaneous          | 30.00              | Replaces Light City Central Pharmacy (~19.60 € avg) and occasional school supplies. |
+|-----------------------------------|--------------------|---------|
+| TOTAL                             | 3,008.38           | Leaves 2,991.62 € monthly surplus out of 6,000.00 € combined net salaries (2,600.00 € + 3,400.00 €). |
